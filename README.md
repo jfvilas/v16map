@@ -4,7 +4,7 @@ The traffic incidents published by Spain's DGT, live on a map inside a [Kwirth](
 with the **V16 emergency beacons** in red: the light a driver switches on, since 2026, instead of walking out
 with the warning triangles.
 
-![Every incident in Spain](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/v16map/docs/screenshots/map.png)
+![Every incident in Spain](https://raw.githubusercontent.com/jfvilas/v16map/master/docs/screenshots/map.png)
 
 - Kwirth: https://kwirthmagnify.dev — source at https://github.com/kwirthmagnify/kwirth
 - Plugin source: https://github.com/jfvilas/kwirth (folder `plugins/v16map`)
@@ -56,11 +56,11 @@ The cluster needs outbound access to the DGT feed, and your browser to `tile.ope
 
 The setup:
 
-![Setup](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/v16map/docs/screenshots/setup.png)
+![Setup](https://raw.githubusercontent.com/jfvilas/v16map/master/docs/screenshots/setup.png)
 
 A V16 beacon selected:
 
-![Selected](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/v16map/docs/screenshots/selected.png)
+![Selected](https://raw.githubusercontent.com/jfvilas/v16map/master/docs/screenshots/selected.png)
 
 ## Building
 
