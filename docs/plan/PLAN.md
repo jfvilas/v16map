@@ -1,14 +1,14 @@
 # V16 Map — PLAN
 
-> **Status: OPEN.** S1 built and tried on a local Kwirth (0.6.94, kind) installed from a `.tgz`; not published
-> to npm yet. It closes the *"a consumer"* item of the
-> [v16 provider backlog](../../../../providers/v16/docs/plan/BACKLOG.md).
+> **Status: CLOSED.** S1 delivered and published: `@jfvilas/kwirth-plugin-v16map` on npm (0.1.5 the latest, in the
+> jfvilas marketplace). What is left is the backlog below. It closes the *"a consumer"* item of the
+> [v16 provider backlog](https://github.com/jfvilas/v16/blob/master/docs/plan/BACKLOG.md).
 
 ## Streams
 
 | stream | delivery | status |
 |---|---|---|
-| S1 | V16 Map end to end | 🟡 `0.1.2`: harness 38, e2e 10 cases written, QA by hand on a local Kwirth; npm publish pending |
+| S1 | V16 Map end to end | ✅ `0.1.2`: harness 38, e2e 10 cases, QA by hand on a local Kwirth; published (0.1.5 the latest) |
 
 ## What the reconnaissance established
 
@@ -44,6 +44,6 @@
 
 ## Backlog
 
-- Publish to npm and tag `plugin/v16map@0.1.2`.
+- ~~Publish to npm and tag `plugin/v16map@0.1.2`.~~ Done: published, 0.1.5 the latest.
 - Filter by province or cause from the tab, without restarting the channel.
 - Draw linear situations (from/to) as a line instead of their first point.
