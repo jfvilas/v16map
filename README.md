@@ -7,7 +7,7 @@ with the warning triangles.
 ![Every incident in Spain](https://raw.githubusercontent.com/jfvilas/v16map/master/docs/screenshots/map.png)
 
 - Kwirth: https://kwirthmagnify.dev — source at https://github.com/kwirthmagnify/kwirth
-- Plugin source: https://github.com/jfvilas/kwirth (folder `plugins/v16map`)
+- Plugin source: https://github.com/jfvilas/v16map
 - npm: `@jfvilas/kwirth-plugin-v16map`
 - Map tiles © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors
 

@@ -3,7 +3,7 @@
 > **Type:** Plugin (channel)<br>
 > **Package:** `@jfvilas/kwirth-plugin-v16map`<br>
 > **Marketplace:** `https://raw.githubusercontent.com/jfvilas/kwirth/master/manifest.json`<br>
-> **Requires:** the [v16 provider](../../../../providers/v16) (`@jfvilas/kwirth-provider-v16`)<br>
+> **Requires:** the [v16 provider](https://github.com/jfvilas/v16) (`@jfvilas/kwirth-provider-v16`)<br>
 > **Icon:** 📍
 
 ## Overview
@@ -74,4 +74,4 @@ The **header** says how many situations and beacons there are, when the last mes
 ## Related
 
 - [V16 Map reference](reference.md) — instance configuration and messages.
-- [v16 provider](../../../../providers/v16/README.md) — the feed, the polling and how a beacon is recognised.
+- [v16 provider](https://github.com/jfvilas/v16/blob/master/README.md) — the feed, the polling and how a beacon is recognised.
